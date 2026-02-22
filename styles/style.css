@@ -1,0 +1,21 @@
+html {
+  background-color: rgb(255, 228, 138);
+}
+body {
+  font-family: "Betania Patmos In", cursive;
+}
+img {
+  max-width: 50%;
+  height: auto;
+  text-align: center;
+}
+h1 {
+  color: rgb(225, 124, 0);
+  text-align: center;
+  font-weight: 400;
+  font-size: 5rem;
+  font-style: normal;
+}
+#subtitle {
+  color: rgb(199, 111, 2);
+}
